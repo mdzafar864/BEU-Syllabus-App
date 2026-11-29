@@ -4,7 +4,7 @@
 
 # BEU Syllabus App
 
-**Every Bihar Engineering University B.Tech syllabus in one place.**
+**Bihar Engineering University B.Tech syllabus in one place.**
 Branch-wise · Semester-wise · Session-wise · Installable PWA
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Open_App-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mdzafar864.github.io/BEU-Syllabus-App/)
