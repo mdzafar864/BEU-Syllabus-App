@@ -174,8 +174,6 @@ BEU-Syllabus-App
 │   │   └── razorpay-webhook.js               # Razorpay: signed webhook (raw body)
 │   ├── src/                   # app, config, db, seed, validate, instance,
 │   │                          # payments (donation logic), payments-instance
-│   ├── test/
-│   │   └── payments.test.js   # Payment tests (no network needed)
 │   ├── scripts/seed.js        # Manual DB seed
 │   ├── server.js              # Local / Node host entry (analytics + payment routes)
 │   ├── package.json           # Dependencies (mongodb, razorpay)
