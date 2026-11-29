@@ -2,17 +2,19 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-
-    <!-- NOTE: the API origin in connect-src below must match apiBase in js/config.js. -->
-    <!-- Content Security Policy: compatible with GA4, Google Drive PDF previews and this PWA -->
     <meta
       http-equiv="Content-Security-Policy"
       content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://checkout.razorpay.com; connect-src 'self' https://drive.google.com https://drive.usercontent.google.com https://*.googleusercontent.com https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com https://beu-syllabus-app.vercel.app https://lumberjack.razorpay.com; img-src 'self' data: blob: https:; style-src 'self'; font-src 'self' data: https:; frame-src https://*.google.com https://api.razorpay.com https://checkout.razorpay.com; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;"
     />
     <meta
       name="viewport"
-      content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
     />
+
+    <title>
+      BEU Syllabus | Bihar Engineering University Syllabus PDF (1st–8th
+      Semester)
+    </title>
 
     <!-- Google Verification -->
     <meta
@@ -20,19 +22,7 @@
       content="o4SUX7ZbxE9gI4_-edZ2Wxp_cFjMwllnNxnvU72gkbE"
     />
 
-    <!-- Google Analytics 4 -->
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=G-K3DNQHVT90"
-    ></script>
-    <script src="js/analytics.js"></script>
-
     <!-- ================= SEO Meta Tags Start ================= -->
-    <title>
-      BEU Syllabus | Bihar Engineering University Syllabus PDF (1st–8th
-      Semester)
-    </title>
-
     <meta
       name="description"
       content="BEU Syllabus provides Bihar Engineering University syllabus PDFs for 1st to 8th semester. View and download CSE, Civil, Mechanical, Electrical, ECE and IoT syllabus online. Mobile-friendly and PWA supported."
@@ -44,8 +34,6 @@
     />
 
     <meta name="author" content="Md Zafar" />
-    <meta name="developer" content="Md Zafar" />
-    <meta name="publisher" content="MZ Tech Solutions" />
 
     <!-- Search Engine -->
     <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -158,10 +146,17 @@
     <!-- External CSS -->
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/stats.css" />
+
+    <!-- Google Analytics 4 -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-K3DNQHVT90"
+    ></script>
+    <script src="js/analytics.js"></script>
   </head>
 
   <body>
-    <div class="box">
+    <main class="box">
       <div class="header-center">
         <img
           id="logo"
@@ -174,7 +169,7 @@
         <p class="app-tagline">Bihar Engineering University</p>
       </div>
 
-      <select id="branch" name="branch">
+      <select id="branch" name="branch" aria-label="Select branch">
         <option value="">Select Branch</option>
 
         <option value="CSE">Computer Science &amp; Engineering (CSE)</option>
@@ -245,7 +240,7 @@
         <option value="FTM">Food Technology &amp; Management</option>
       </select>
 
-      <select id="sem" disabled>
+      <select id="sem" name="semester" aria-label="Select semester" disabled>
         <option value="">Select Semester</option>
         <option value="1st">1st Semester</option>
         <option value="2nd">2nd Semester</option>
@@ -257,13 +252,13 @@
         <option value="8th">8th Semester</option>
       </select>
 
-      <select id="session" disabled>
-        <option value="">Select Semester</option>
+      <select id="session" name="session" aria-label="Select session" disabled>
+        <option value="">Select Session</option>
       </select>
 
       <button id="open-btn" type="button">Open Syllabus</button>
 
-      <div id="msg">
+      <div id="msg" role="status" aria-live="polite">
         Choose a branch, semester and session to view the syllabus.
       </div>
 
@@ -317,7 +312,7 @@
           <strong>Support Our Work</strong>
           <span>Help us keep this platform free for everyone</span>
         </div>
-        <button id="donate-btn" type="button" aria-label="Donate">
+        <button id="donate-btn" type="button">
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
             <path
               fill="currentColor"
@@ -389,11 +384,16 @@
         </svg>
         <span class="wa-label">Send Syllabus</span>
       </a>
-    </div>
+    </main>
 
     <!-- DEVELOPER MODAL -->
     <div class="modal" id="dev-modal">
-      <div class="developer-modal">
+      <div
+        class="developer-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="dev-title"
+      >
         <!-- Header -->
         <div class="dev-header">
           <button
@@ -412,14 +412,14 @@
             />
           </div>
 
-          <h2>Md Zafar</h2>
+          <h2 id="dev-title">Md Zafar</h2>
 
           <p>
-            <span class="dev-role"> Founder of MZ Tech Solutions </span>
+            <span class="dev-role">Founder of MZ Tech Solutions</span>
 
-            <span class="dev-title">
-              Full-Stack Developer • UI/UX Designer • PWA Specialist
-            </span>
+            <span class="dev-title"
+              >Full-Stack Developer • UI/UX Designer • PWA Specialist</span
+            >
           </p>
         </div>
         <!-- End Header -->
@@ -438,7 +438,7 @@
             <a
               href="https://www.linkedin.com/in/mdzafar864"
               target="_blank"
-              rel="noopener"
+              rel="noopener noreferrer"
             >
               View Profile
             </a>
@@ -452,7 +452,7 @@
           <a
             href="https://youtube.com/@engineerspathwayofficial?si=uvPvpPB5yO424cr-"
             target="_blank"
-            rel="noopener"
+            rel="noopener noreferrer"
             class="youtube-btn"
           >
             ▶ Visit My YouTube Channel
@@ -469,9 +469,14 @@
 
     <!-- PDF MODAL -->
     <div class="modal" id="pdf-modal">
-      <div class="modal-box">
+      <div
+        class="modal-box"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="pdf-title"
+      >
         <div class="modal-top">
-          <strong>Syllabus PDF</strong>
+          <strong id="pdf-title">Syllabus PDF</strong>
           <div class="btn-group">
             <button class="close-btn" id="close-pdf-btn" type="button">
               Close
@@ -493,9 +498,9 @@
     </footer>
 
     <!-- External Scripts -->
+    <script src="js/config.js"></script>
     <script src="js/data.js"></script>
     <script src="js/app.js"></script>
-    <script src="js/config.js"></script>
     <script src="js/donate.js"></script>
     <script src="js/tracker.js"></script>
     <script src="js/user-id.js"></script>
