@@ -5,11 +5,11 @@
     <!-- Content Security Policy: compatible with GA4, Google Drive PDF previews and this PWA -->
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://checkout.razorpay.com; connect-src 'self' https://drive.google.com https://drive.usercontent.google.com https://*.googleusercontent.com https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com https://beu-syllabus-app.vercel.app https://lumberjack.razorpay.com; img-src 'self' data: blob: https:; style-src 'self'; style-src-attr 'unsafe-inline'; font-src 'self' data: https:; frame-src https://*.google.com https://api.razorpay.com https://checkout.razorpay.com; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;"
+      content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://checkout.razorpay.com; connect-src 'self' https://drive.google.com https://drive.usercontent.google.com https://*.googleusercontent.com https://www.google-analytics.com https://region1.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://stats.g.doubleclick.net https://www.googletagmanager.com https://beu-syllabus-app.vercel.app https://lumberjack.razorpay.com; img-src 'self' data: blob: https:; style-src 'self'; style-src-elem 'self' 'unsafe-inline'; style-src-attr 'unsafe-inline'; font-src 'self' data: https:; frame-src https://*.google.com https://api.razorpay.com https://checkout.razorpay.com; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;"
     />
     <meta
       name="viewport"
-      content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
     />
 
     <!-- Google Verification -->
@@ -247,7 +247,7 @@
       </select>
 
       <select id="session" disabled>
-        <option value="">Select Semester</option>
+        <option value="">Select Session</option>
       </select>
 
       <button id="open-btn" type="button">Open Syllabus</button>
@@ -481,7 +481,7 @@
       © 2026 MZ Tech Solutions. <b>All Rights Reserved.</b>
     </footer>
 
-     <!-- External Scripts -->
+    <!-- External Scripts -->
     <script src="js/config.js"></script>
     <script src="js/data.js"></script>
     <script src="js/app.js"></script>
