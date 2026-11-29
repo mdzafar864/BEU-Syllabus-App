@@ -1,48 +1,50 @@
-<p align="center">
-  <img src="./assets/logo.png" alt="BEU Syllabus App Logo" width="140">
-</p>
+<div align="center">
 
-<h1 align="center">📚 BEU Syllabus App</h1>
+<img src="./assets/logo.png" alt="BEU Syllabus App logo" width="120">
 
-<p align="center">
-  <b>One place for all Bihar Engineering University (BEU) B.Tech syllabus</b><br>
-  Branch-wise • Semester-wise • Session-wise • Installable PWA
-</p>
+# BEU Syllabus App
 
-<p align="center">
-  <a href="https://mdzafar864.github.io/BEU-Syllabus-App/"><img src="https://img.shields.io/badge/Live-Demo-blue?style=for-the-badge" alt="Live Demo"></a>
-  <a href="./archive/v1.0"><img src="https://img.shields.io/badge/Serverless-v1.0%20Archive-purple?style=for-the-badge" alt="Serverless v1.0 Archive"></a>
-  <img src="https://img.shields.io/badge/PWA-Supported-success?style=for-the-badge" alt="PWA">
-  <img src="https://img.shields.io/badge/Responsive-Yes-brightgreen?style=for-the-badge" alt="Responsive">
-  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License">
-</p>
+**Every Bihar Engineering University B.Tech syllabus in one place.**
+Branch-wise · Semester-wise · Session-wise · Installable PWA
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/MongoDB%20Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB Atlas">
-  <img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white" alt="Razorpay">
-  <img src="https://img.shields.io/badge/GitHub%20Pages-222?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages">
-</p>
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_App-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mdzafar864.github.io/BEU-Syllabus-App/)
+[![Deploy](https://img.shields.io/badge/Deploy-GitHub_Pages-222?style=for-the-badge&logo=github&logoColor=white)](./.github/workflows/deploy.yml)
+[![PWA](https://img.shields.io/badge/PWA-Installable-16a34a?style=for-the-badge&logo=pwa&logoColor=white)](#-features)
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](#-license)
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![MongoDB Atlas](https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=white)
+![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white)
+
+[Live App](https://mdzafar864.github.io/BEU-Syllabus-App/) ·
+[Features](#-features) ·
+[Architecture](#-architecture) ·
+[Quick Start](#-quick-start) ·
+[API Docs](./server/README.md) ·
+[Contributing](#-contributing)
+
+</div>
 
 ---
 
-## 📑 Table of Contents
+## Table of Contents
 
 - [About](#-about)
 - [Features](#-features)
-- [Versions](#-versions)
-- [Supported Branches & Semesters](#-supported-branches--semesters)
-- [Project Architecture](#-project-architecture)
-- [Project Structure](#-project-structure)
+- [Coverage](#-coverage)
 - [Screenshots](#-screenshots)
-- [Getting Started](#-getting-started)
-- [Deployment (CI/CD)](#-deployment-cicd)
-- [Stats Bar & Usage Tracking](#-stats-bar--usage-tracking)
+- [Architecture](#-architecture)
+- [Project Structure](#-project-structure)
+- [Quick Start](#-quick-start)
+- [Configuration](#-configuration)
+- [Deployment](#-deployment)
+- [Analytics & Privacy](#-analytics--privacy)
 - [Donations (Razorpay)](#-donations-razorpay)
-- [Archive Folder](#-archive-folder)
+- [Versions & Archive](#-versions--archive)
 - [Roadmap](#-roadmap)
 - [Contributing](#-contributing)
 - [Developer](#-developer)
@@ -52,151 +54,39 @@
 
 ## 📖 About
 
-**BEU Syllabus App** is a **Progressive Web App (PWA)** for students of **Bihar Engineering University (BEU)**. It gives **branch-wise**, **semester-wise** and **session-wise** B.Tech syllabus PDFs with an easy interface. Preview and download the latest syllabus from any device, no login needed.
+**BEU Syllabus App** is a Progressive Web App for students of **Bihar Engineering University (BEU)**. Pick a semester, a session and a branch, then preview or download the official syllabus PDF. No login, no sign-up, and it works on any device.
+
+The frontend is a **static site on GitHub Pages**. A small **Node.js API on Vercel** handles anonymous usage stats and optional donations, with **MongoDB Atlas** as the database.
 
 ---
 
 ## ✨ Features
 
-|                                                                   |                                                  |
-| ----------------------------------------------------------------- | ------------------------------------------------ |
-| 📚 Branch-wise syllabus                                           | 🎓 Semester & session navigation                 |
-| 📄 In-app PDF preview                                             | 📥 One-click download                            |
-| 📱 Mobile & desktop friendly                                      | 🌐 Installable PWA (works like an app)           |
-| ⚡ Fast loading with service worker cache                         | 🔄 Auto-update on every deploy                   |
-| 📊 Live stats bar (Total / Active users, Downloads)               | 🔒 Anonymous tracking, no personal data          |
-| 💙 Support the project with **Razorpay** (UPI, cards, netbanking) | 🛟 UPI fallback if online payment is unavailable |
+| Syllabus | App experience | Platform |
+| --- | --- | --- |
+| 📚 Branch-wise syllabus | 🌐 Installable PWA | 📊 Live stats bar (Total, Active, Downloads) |
+| 🎓 Semester and session navigation | ⚡ Fast loads via service worker | 🔒 Anonymous tracking, no personal data |
+| 📄 In-app PDF preview | 🔄 Update prompt on every new deploy | 💙 Razorpay donations (UPI, cards, netbanking) |
+| 📥 One-click download | 📱 Responsive on mobile and desktop | 🛟 UPI fallback if online payment is down |
 
 ---
 
-## 🗂 Versions
+## 🎓 Coverage
 
-| Version               | Type                                       | Location                                 | Notes                                                        |
-| --------------------- | ------------------------------------------ | ---------------------------------------- | ------------------------------------------------------------ |
-| **Current (v1.0.x+)** | Static frontend + analytics & payments API | [`/`](./) (root) + [`/server`](./server) | Stats bar, click tracking, Razorpay donations, MongoDB Atlas |
-| **v1.0 (archive)**    | ⚡ **Serverless** (frontend only)          | [`/archive/v1.0`](./archive/v1.0)        | No backend, no database, no stats bar. Only GitHub Pages     |
+|  |  |
+| --- | --- |
+| **Semesters** | 1st to 8th |
+| **Sessions** | 2018-2023 · 2024-2028 · 2026-2030 (1st semester) |
+| **Branches** | 35+ across the groups below |
 
-> Want the simplest possible version with zero backend? Use the [serverless v1.0 archive](./archive/v1.0).
+| Group | Branches |
+| --- | --- |
+| **Computer & IT** | CSE · AI · AIML · Cyber Security · Data Science · IoT · IoT & Cyber Security (Blockchain) · Networks · IT · Mathematics & Computing · 3-D Animation & Graphics |
+| **Electrical & Electronics** | EE · EEE · ECE · ACT · VLSI · EIE |
+| **Mechanical & Civil** | ME · MSME · Robotics & Automation · Mechatronics · Aeronautical · Biomedical & Robotics · Mining · CE · CE with Computer Applications |
+| **Chemical & Allied** | Chemical · Petrochemical · Leather Technology · Plastic & Polymer · Waste Management · Fire Technology & Safety · Food Processing · Food Technology & Management |
 
----
-
-## 🎓 Supported Branches & Semesters
-
-**Branches:** CSE • IT • AI • AIML • AIDS • Civil (CE) • Mechanical (ME) • Electrical (EE) • ECE • EEE • IoT
-
-**Semesters:** 1st to 8th
-
----
-
-## 🏗 Project Architecture
-
-```text
-                    ┌───────────────────────────────┐
-                    │   GitHub Pages (static host)  │
-                    │  index.html • css • js • PWA  │
-                    └───────────────┬───────────────┘
-                                    │
-        ┌───────────────────────────┼───────────────────────────┐
-        │                           │                           │
- Syllabus data (js/data.js)   tracker.js / stats.js         donate.js
- semester → session →               │                           │
- branch → PDF                POST /api/track          POST /api/create-order
-                             GET  /api/stats          POST /api/verify-payment
-                                    │                           │
-                                    │                           │ ◄── Razorpay Checkout modal
-                                    │                           │     (loaded only on Donate click)
-                          ┌─────────▼───────────────────────────▼─────────┐
-                          │             server/ (Node API)                │
-                          │             Vercel / Render ...               │
-                          │  api/ → src/app.js (analytics)                │
-                          │       → src/payments.js (donations)           │
-                          └───────┬───────────────────────────┬───────────┘
-                                  │                           │
-                       ┌──────────▼──────────┐       ┌────────▼─────────┐
-                       │    MongoDB Atlas    │       │     Razorpay     │
-                       │ events • visitors • │       │ orders, payments │
-                       │ counters • donations│       └────────┬─────────┘
-                       └─────────────────────┘                │
-                                  ▲   POST /api/razorpay-webhook (signed)
-                                  └───────────────────────────┘
-
-   archive/v1.0  →  old serverless build (frontend only, no API / DB / payments)
-```
-
-### How it works
-
-1. The frontend is fully static and hosted on **GitHub Pages**.
-2. Syllabus links live in `js/data.js` as `syllabus[semester][session][branch] = pdfLink`.
-3. `service-worker.js` caches the app for offline-friendly, fast loading. `scripts/build-sw.js` stamps a fresh build id on every deploy so users always get updates.
-4. `tracker.js` and `stats.js` talk to the **`server/`** API, which stores anonymous usage data in **MongoDB Atlas**. A static site cannot connect to Atlas directly (the password would be public), so the API sits in between.
-5. `scripts/update-user-stats.js` reads the total user count from MongoDB during every deploy and writes it to the public file `user-stats.json` (linked from the `<head>` of `index.html`). See [Public user stats file](#public-user-stats-file).
-6. `donate.js` handles donations. The browser only suggests an amount; the **`server/`** API creates the Razorpay order, verifies the payment signature and records the result in the `donations` collection. The Razorpay **key secret never reaches the browser**.
-
----
-
-## 📂 Project Structure
-
-```text
-BEU-Syllabus-App
-│
-├── index.html                 # App entry point (PWA shell + CSP)
-├── manifest.json              # PWA manifest
-├── service-worker.js          # Offline cache (build id stamped on deploy)
-├── version.json               # App version + build id
-├── user-stats.json            # Public total-users / downloads file (refreshed on deploy)
-├── robots.txt                 # SEO
-├── sitemap.xml                # SEO
-│
-├── css/
-│   ├── style.css              # Main styles
-│   └── stats.css              # Stats bar styles
-│
-├── js/
-│   ├── app.js                 # Core app logic / navigation
-│   ├── data.js                # Syllabus data (semester → session → branch → PDF)
-│   ├── analytics.js           # Google Analytics 4
-│   ├── config.js              # API URL + tracking settings
-│   ├── tracker.js             # Click / action tracking → MongoDB + GA4
-│   ├── stats.js               # Stats bar (Total, Active, Downloads)
-│   └── donate.js              # Razorpay donations (amount picker, Checkout, verify)
-│
-├── assets/
-│   ├── logo.png, Developer.png
-│   ├── icon-192/512.png, icon-maskable-192/512.png, apple-touch-icon.png
-│   ├── favicon.ico / .svg / -96x96.png
-│   └── screenshots/           # README screenshots
-│
-├── server/                    # Analytics + payments API (Node.js + MongoDB Atlas)
-│   ├── api/                   # Vercel functions
-│   │   ├── track.js, stats.js, health.js     # analytics
-│   │   ├── create-order.js                   # Razorpay: create order
-│   │   ├── verify-payment.js                 # Razorpay: verify signature + payment
-│   │   └── razorpay-webhook.js               # Razorpay: signed webhook (raw body)
-│   ├── src/                   # app, config, db, seed, validate, instance,
-│   │                          # payments (donation logic), payments-instance
-│   ├── scripts/seed.js        # Manual DB seed
-│   ├── server.js              # Local / Node host entry (analytics + payment routes)
-│   ├── package.json           # Dependencies (mongodb, razorpay)
-│   ├── .env.example           # Environment variable template (MongoDB + Razorpay)
-│   └── README.md              # API documentation
-│
-├── scripts/
-│   ├── build-sw.js            # Stamps build id into service-worker.js & version.json
-│   └── update-user-stats.js   # Reads total users from MongoDB → writes user-stats.json
-│
-├── .github/workflows/
-│   └── deploy.yml             # Update stats JSON + build + deploy to GitHub Pages (hourly too)
-│
-└── archive/                   # 🗄 Store folder (old versions)
-    ├── .nojekyll              # Tells GitHub Pages to skip Jekyll processing here
-    └── v1.0/                  # ⚡ Serverless version (frontend only)
-        ├── index.html, manifest.json, service-worker.js, version.json
-        ├── css/style.css
-        ├── js/ (app.js, analytics.js, data.js)
-        ├── assets/
-        ├── scripts/build-sw.js
-        └── .github/workflows/deploy.yml
-```
+> Which branches appear for a given semester and session depends on the data in [`js/data.js`](./js/data.js).
 
 ---
 
@@ -204,138 +94,259 @@ BEU-Syllabus-App
 
 <table align="center">
   <tr>
-    <td align="center"><b>🏠 Home</b><br><br><img src="./assets/screenshots/home.png" alt="Home" width="260"></td>
-    <td align="center"><b>📂 Branch</b><br><br><img src="./assets/screenshots/branch.png" alt="Branch" width="260"></td>
-    <td align="center"><b>🎓 Semester</b><br><br><img src="./assets/screenshots/semester.png" alt="Semester" width="260"></td>
+    <td align="center"><b>🏠 Home</b><br><br><img src="./assets/screenshots/home.png" alt="Home" width="240"></td>
+    <td align="center"><b>📂 Branch</b><br><br><img src="./assets/screenshots/branch.png" alt="Branch" width="240"></td>
+    <td align="center"><b>🎓 Semester</b><br><br><img src="./assets/screenshots/semester.png" alt="Semester" width="240"></td>
   </tr>
   <tr>
-    <td align="center"><b>📅 Session</b><br><br><img src="./assets/screenshots/session.png" alt="Session" width="260"></td>
-    <td align="center"><b>📄 PDF Viewer</b><br><br><img src="./assets/screenshots/pdf-viewer.png" alt="PDF Viewer" width="260"></td>
-    <td align="center"><b>👨‍💻 Developer Info</b><br><br><img src="./assets/screenshots/developer-info.png" alt="Developer Info" width="260"></td>
+    <td align="center"><b>📅 Session</b><br><br><img src="./assets/screenshots/session.png" alt="Session" width="240"></td>
+    <td align="center"><b>📄 PDF Viewer</b><br><br><img src="./assets/screenshots/pdf-viewer.png" alt="PDF Viewer" width="240"></td>
+    <td align="center"><b>👨‍💻 Developer</b><br><br><img src="./assets/screenshots/developer-info.png" alt="Developer info" width="240"></td>
   </tr>
 </table>
 
 ---
 
-## 🚀 Getting Started
+## 🏗 Architecture
 
-### Run the frontend
+```mermaid
+flowchart TB
+    subgraph Client["GitHub Pages · static PWA"]
+        UI["index.html · app.js · data.js"]
+        SW["service-worker.js"]
+        TR["tracker.js · stats.js · user-id.js"]
+        DN["donate.js"]
+    end
+
+    subgraph API["server/ · Node API on Vercel (bom1)"]
+        AN["Analytics routes<br/>track · stats · users · health"]
+        PY["Payment routes<br/>create-order · verify-payment · razorpay-webhook"]
+    end
+
+    DB[("MongoDB Atlas<br/>events · visitors · users<br/>counters · donations")]
+    RZP["Razorpay"]
+
+    UI --> SW
+    TR -->|"POST /api/track · /api/users<br/>GET /api/stats"| AN
+    DN -->|"POST /api/create-order<br/>POST /api/verify-payment"| PY
+    AN --> DB
+    PY --> DB
+    PY <--> RZP
+    RZP -.->|"signed webhook"| PY
+```
+
+### How it works
+
+1. **Static frontend.** Hosted on GitHub Pages. Syllabus links live in `js/data.js` as `syllabus[semester][session][branch] = pdfLink`.
+2. **Service worker.** Caches the app shell for fast, offline-friendly loads. `scripts/build-sw.js` stamps a fresh build id on every deploy. The syllabus data (`data.js`) and the app version (`version.json`) are refreshed by **separate, independent modules**, so a syllabus update never needs a full app update.
+3. **Anonymous identity.** `user-id.js` creates a random `userId` in `localStorage` and registers it once with `POST /api/users`. If the user is offline, it retries on the next load.
+4. **Tracking and stats.** `tracker.js` batches clicks and actions to `POST /api/track` (plus Google Analytics 4). `stats.js` polls `GET /api/stats` for the stats bar. A static site cannot talk to Atlas directly (the password would be public), so the API sits in between.
+5. **Public stats file.** `scripts/update-user-stats.js` writes totals into `user-stats.json` on every deploy (see [Public stats file](#public-stats-file)).
+6. **Donations.** `donate.js` only suggests an amount. The API creates the Razorpay order, verifies the signature and records the result. **Secrets never reach the browser.**
+
+---
+
+## 📂 Project Structure
+
+```text
+BEU-Syllabus-App
+├── index.html                 # App shell (PWA entry + Content Security Policy)
+├── manifest.json              # PWA manifest
+├── service-worker.js          # Offline cache, data + version update modules
+├── version.json               # App version + build id
+├── user-stats.json            # Public totals (placeholder; real values at deploy)
+├── robots.txt · sitemap.xml   # SEO
+│
+├── css/
+│   ├── style.css              # Main styles
+│   └── stats.css              # Stats bar styles
+│
+├── js/
+│   ├── app.js                 # Core logic and navigation
+│   ├── data.js                # Syllabus data (semester → session → branch → PDF)
+│   ├── config.js              # API URL and timers
+│   ├── analytics.js           # Google Analytics 4
+│   ├── tracker.js             # Click / action tracking → API + GA4
+│   ├── user-id.js             # Anonymous userId → POST /api/users
+│   ├── stats.js               # Stats bar (Total, Active, Downloads)
+│   └── donate.js              # Razorpay donations
+│
+├── assets/                    # Logo, icons, favicons, screenshots
+│
+├── server/                    # Node API (only dependency: mongodb)
+│   ├── api/                   # Vercel functions, one file per route
+│   │   ├── track.js · stats.js · users.js · health.js
+│   │   └── create-order.js · verify-payment.js · razorpay-webhook.js
+│   ├── src/                   # app, config, db, seed, validate, instance,
+│   │                          # payments, payments-instance, razorpay-lite
+│   ├── scripts/seed.js        # Manual DB seed
+│   ├── server.js              # Local / Node host entry
+│   ├── vercel.json            # Region (bom1) + Fluid compute
+│   ├── .env.example           # Environment template
+│   └── README.md              # Full API documentation
+│
+├── scripts/
+│   ├── build-sw.js            # Stamps build id + version
+│   └── update-user-stats.js   # MongoDB totals → user-stats.json
+│
+├── .github/workflows/deploy.yml   # Stats refresh + build + deploy (hourly too)
+│
+└── archive/                   # Old versions (see Versions & Archive)
+    ├── .nojekyll
+    └── v1.0/                  # Serverless build, frontend only
+```
+
+---
+
+## 🚀 Quick Start
+
+**Requirements:** Node.js 20.6 or newer (only for the API and scripts).
+
+### 1. Run the frontend
 
 ```bash
 git clone https://github.com/mdzafar864/BEU-Syllabus-App.git
 cd BEU-Syllabus-App
-```
-
-Open `index.html`, or serve it locally (recommended, needed for the service worker):
-
-```bash
 npx serve .
 ```
 
-### Run the analytics API locally (optional)
+Serving over HTTP is recommended because the service worker does not run from `file://`.
+
+### 2. Run the API locally (optional)
 
 ```bash
 cd server
-cp .env.example .env      # add your MongoDB Atlas + Razorpay TEST details
+cp .env.example .env      # add MongoDB Atlas (and Razorpay TEST keys if needed)
 npm install
-npm test                  # payment tests, no network needed
-npm run dev
+npm run dev               # http://localhost:3000
 ```
 
-Check it at `http://localhost:3000/api/health`. The donation routes (`/api/create-order`, `/api/verify-payment`, `/api/razorpay-webhook`) run on the same server.
+Check `http://localhost:3000/api/health`. For local testing set `apiBase: "http://localhost:3000"` in `js/config.js` and add that origin to `connect-src` in `index.html`.
 
-### Use the serverless version (no backend)
+### 3. Serverless version (no backend)
 
 ```bash
-cd archive/v1.0
-npx serve .
+cd archive/v1.0 && npx serve .
 ```
 
 ---
 
-## 🔄 Deployment (CI/CD)
+## ⚙️ Configuration
 
-Pushing to `main` (and an **hourly schedule**, `17 * * * *`, so the stats file stays fresh) runs [`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml), which:
+### Frontend: `js/config.js`
 
-1. Checks out the repo and sets up Node 22.
-2. Runs `npm install --prefix server` and `node scripts/update-user-stats.js` to refresh `user-stats.json` from MongoDB (needs the `MONGODB_URI` secret; if it is missing or the database is down, the committed file is deployed unchanged).
-3. Runs `node scripts/build-sw.js` to stamp a fresh **build id** into `service-worker.js` and `version.json` (deployed copy only, nothing is committed back).
-4. Removes `scripts`, `.github`, `.git` and `server/node_modules` from the published output. (`js/donate.js` is part of the hashed, cached app shell like the other scripts.)
-5. Uploads and deploys to **GitHub Pages**.
+| Key | Default | Purpose |
+| --- | --- | --- |
+| `apiBase` | Vercel API URL | API origin. Empty means tracking is off and the stats bar shows `—`. |
+| `heartbeatMs` | `20000` | How often an open page tells the server it is still active. |
+| `statsRefreshMs` | `10000` | How often the stats bar refreshes. |
+| `mirrorUiEventsToGA` | `true` | Also send clicks and dropdown changes to GA4. |
 
-Bump the patch version when releasing:
+> If you change `apiBase`, add the same origin to `connect-src` in the Content Security Policy in `index.html`. Razorpay hosts are already allowed.
 
-```bash
-node scripts/build-sw.js --bump     # 1.0.2 -> 1.0.3
-```
+### Backend: environment variables
+
+| Variable | Default | Purpose |
+| --- | --- | --- |
+| `MONGODB_URI` | required | Atlas connection string |
+| `MONGODB_DB` | `beu_syllabus` | Database name |
+| `ALLOWED_ORIGINS` | `https://mdzafar864.github.io` | Comma-separated CORS allow-list. Other sites get `403`. |
+| `ACTIVE_WINDOW_MINUTES` | `1` (production: `3`) | Safety-net window for "active" users. Keep it at least 3× the heartbeat. |
+| `EVENT_TTL_DAYS` | `180` | Auto-delete raw events (`0` keeps them forever). Totals are unaffected. |
+| `AUTO_SEED` | `true` (production: `false`) | Create missing collections and indexes on start-up. |
+| `RATE_LIMIT_PER_MIN` | `300` | Per-IP limit. Generous because colleges share IPs. |
+| `TRUST_PROXY` | `true` | Use the real client IP behind Vercel / Render / nginx. |
+| `RAZORPAY_KEY_ID` · `RAZORPAY_KEY_SECRET` · `RAZORPAY_WEBHOOK_SECRET` | none | Donations. See [Donations](#-donations-razorpay). |
+| `DONATION_MIN_INR` · `DONATION_MAX_INR` · `DONATION_RATE_LIMIT_PER_MIN` | `1` · `50000` · `20` | Donation limits and abuse protection. |
+
+Full reference and production tuning notes: [`server/README.md`](./server/README.md).
 
 ---
 
-## 📊 Stats Bar & Usage Tracking
+## 🔄 Deployment
 
-A stats bar under the **Install / App Mode Active** button shows **Total Users**, **Active Users** and **Downloads**. Every button click, dropdown change and app action is saved to **MongoDB Atlas**, next to the existing **Google Analytics 4** tracking.
+### Frontend (GitHub Pages)
 
-```text
-Browser (GitHub Pages) ──► server/ API (Vercel / Render / ...) ──► MongoDB Atlas
-   tracker.js, stats.js        POST /api/track   GET /api/stats
+A push to `main`, a manual run, or the **hourly schedule** (`17 * * * *`) runs [`deploy.yml`](./.github/workflows/deploy.yml):
+
+1. Check out the repo and set up Node 22.
+2. Install server dependencies and run `scripts/update-user-stats.js` to refresh `user-stats.json` (needs the `MONGODB_URI` secret; without it, or if the DB is down, the committed file ships unchanged).
+3. Run `scripts/build-sw.js` to stamp a fresh build id into `service-worker.js` and `version.json`. Nothing is committed back.
+4. Remove `scripts`, `.github`, `.git` and `server/node_modules` from the published output.
+5. Upload and deploy to GitHub Pages.
+
+Bump the version when releasing:
+
+```bash
+node scripts/build-sw.js --bump     # e.g. 1.0.2 → 1.0.3
 ```
 
-### Setup (about 10 minutes)
+### Backend (Vercel)
 
-1. **Atlas:** create a free cluster and a database user. Under _Network Access_ allow your API host (Vercel needs `0.0.0.0/0`, so use a strong password).
-2. **Deploy `server/`** to Vercel (Root Directory = `server`) or any Node host, using the variables from [`server/.env.example`](./server/.env.example). Open `https://YOUR-API/api/health` to verify.
-3. **Point the app at it** (same URL in both places):
-   - `js/config.js` → `apiBase: "https://YOUR-API"`
-   - `index.html` → add the same origin to `connect-src` in the Content Security Policy. (The Razorpay hosts are already allowed there for donations.)
-4. Push. Until `apiBase` is set, tracking is off and the bar shows `—`.
+1. **Atlas:** create a free cluster and a database user. Under *Network Access* allow `0.0.0.0/0` (Vercel IPs change), so use a strong password.
+2. **Vercel:** import the repo, set **Root Directory** to `server`, add the variables above.
+3. **Region:** `vercel.json` pins functions to `bom1` (Mumbai). It **must match your Atlas region**; change it if your cluster is elsewhere.
+4. **Seed:** with `AUTO_SEED=false`, run `npm run seed` once against a new or empty database.
+5. **Verify:** open `https://YOUR-API/api/health`, then put the URL in `js/config.js` and `index.html` (CSP).
 
-The API creates its collections, indexes and default documents automatically on first connection to an empty database. More details: [`server/README.md`](./server/README.md).
+Any Node host (Render, Railway, Fly, a VPS) also works: `npm install`, then `npm start`.
 
-### What is stored
+---
 
-| Collection  | Holds                                                                                                                                            |
-| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `events`    | One row per click / change / action (`type`, `name`, `data`, `visitorId`, `sessionId`, time). Auto-deleted after `EVENT_TTL_DAYS` (default 180). |
-| `visitors`  | One row per anonymous browser id: first / last seen, language, screen. Powers Total and Active users.                                            |
-| `counters`  | Running Downloads total (kept even after old events expire).                                                                                     |
-| `donations` | One row per Razorpay order (see [Donations](#-donations-razorpay)). Not deleted automatically.                                                   |
+## 📊 Analytics & Privacy
 
-- **Total users** = distinct anonymous browser ids.
-- **Active users** = visitors whose page is open and in the foreground. A heartbeat every 20 s (`heartbeatMs`) keeps them counted; closing or backgrounding the page removes them immediately. `ACTIVE_WINDOW_MINUTES` (default 1) is the safety net for crashed tabs or lost connections.
-- **Downloads** = presses of the Download button in the PDF viewer.
-- 🔒 **Privacy:** no names, emails or IP addresses are stored. The id is a random value in `localStorage`; clearing site data creates a new one.
-- Event types in `events`: `click`, `change`, `action` (mirrored GA4 events), `page_view`, `session_start`.
-- Raw clicks and dropdown changes also go to GA4 as `ui_click` / `ui_select_change`. Set `mirrorUiEventsToGA: false` in `js/config.js` to turn that off.
+The stats bar under the **Install / App Mode Active** button shows **Total Users**, **Active Users** and **Downloads**.
 
-### Public user stats file
+### API routes
 
-`user-stats.json` (project root) is a small public JSON file with the total user count, generated from MongoDB by [`scripts/update-user-stats.js`](./scripts/update-user-stats.js) on every deploy:
+| Route | Purpose |
+| --- | --- |
+| `POST /api/users` | Registers an anonymous `userId`. Returns `201` for a new user and `200` if it exists, so retries are harmless. |
+| `POST /api/track` | Batched click / action events plus the heartbeat. |
+| `GET /api/stats` | `{ totalUsers, activeUsers, totalDownloads }`, cached briefly on the server. |
+| `GET /api/health` | Liveness check. Does not touch the database. |
+
+### Collections
+
+| Collection | Holds |
+| --- | --- |
+| `events` | One row per click / change / action. Auto-deleted after `EVENT_TTL_DAYS`. |
+| `visitors` | One row per anonymous browser: first / last seen, language, screen. Powers Total and Active users. |
+| `users` | One row per registered `userId` with creation time and a truncated user agent. |
+| `counters` | Running Downloads total, kept after old events expire. |
+| `donations` | One row per Razorpay order. Not deleted automatically. |
+
+### Definitions
+
+- **Total users:** distinct anonymous browser ids in `visitors`.
+- **Active users:** visitors whose page is open in the foreground. A heartbeat every 20 s keeps them counted, and closing or backgrounding the page removes them immediately. `ACTIVE_WINDOW_MINUTES` only covers crashed tabs or lost connections.
+- **Downloads:** presses of the Download button in the PDF viewer.
+
+> 🔒 **Privacy:** no names, emails or IP addresses are stored. The id is a random value in `localStorage`; clearing site data creates a new one.
+
+### Public stats file
+
+`user-stats.json` is a small public file generated at deploy time from MongoDB:
 
 ```json
-{
-  "totalUsers": 1234,
-  "totalDownloads": 5678,
-  "updatedAt": "2026-11-29T12:17:00.000Z"
-}
+{ "totalUsers": 1234, "totalDownloads": 5678, "updatedAt": "2026-11-29T12:17:00.000Z" }
 ```
 
-- It is linked in the `<head>` of `index.html`, right below the SEO meta tags, with `<link rel="alternate" type="application/json" href="user-stats.json">` and a `<link rel="preload" as="fetch">`.
-- Only totals are written: no visitor ids, no events, no personal data. `totalUsers` is the document count of the `visitors` collection, the same number `GET /api/stats` returns.
-- The file in the repo is only a placeholder (zeros). The real numbers exist in the deployed site only, nothing is committed back.
+<details>
+<summary><b>Setup and local run</b></summary>
 
-**Setup**
-
-1. Repo → _Settings → Secrets and variables → Actions_ → add the secret **`MONGODB_URI`** (a read-only database user is safest). Optionally add the variable `MONGODB_DB` if your database is not `beu_syllabus`.
-2. In Atlas _Network Access_, allow GitHub runners (their IPs change, so this means `0.0.0.0/0` with a strong password).
-3. Run the workflow once (_Actions → Build and deploy → Run workflow_) and open `https://YOUR-SITE/user-stats.json`.
-
-**Run locally**
+- Only totals are written: no visitor ids, no events, no personal data. The file in the repo is a placeholder of zeros.
+- Add the repo secret **`MONGODB_URI`** (a read-only DB user is safest) and optionally the variable `MONGODB_DB`.
+- In Atlas *Network Access*, allow GitHub runners (`0.0.0.0/0` with a strong password).
+- Run *Actions → Build and deploy → Run workflow*, then open `https://YOUR-SITE/user-stats.json`.
 
 ```bash
 cd server && npm install && cd ..
-node --env-file=server/.env scripts/update-user-stats.js          # keeps the old file if the DB is unreachable
-node --env-file=server/.env scripts/update-user-stats.js --strict # exit code 1 on failure instead
+node --env-file=server/.env scripts/update-user-stats.js          # keeps old file if DB is unreachable
+node --env-file=server/.env scripts/update-user-stats.js --strict # exit code 1 on failure
 ```
+
+</details>
 
 ---
 
@@ -344,69 +355,64 @@ node --env-file=server/.env scripts/update-user-stats.js --strict # exit code 1 
 The **Donate** button opens Razorpay Checkout (UPI, cards, netbanking, wallets). If the API or Razorpay script is unreachable, it falls back to the original UPI flow.
 
 ```text
-Donate click → POST /api/create-order → Razorpay Checkout modal
-             → POST /api/verify-payment → "Thank you" message
-                       (Razorpay webhook confirms in the background)
+Donate click → POST /api/create-order → Razorpay Checkout
+             → POST /api/verify-payment → "Thank you"
+                (Razorpay webhook confirms in the background)
 ```
 
-### API routes
+| Route | Called by | What it does |
+| --- | --- | --- |
+| `POST /api/create-order` | Browser | Validates the amount (whole ₹, within limits), converts to paise **on the server**, creates the order, stores it as `created`. |
+| `GET /api/create-order?warm=1` | Browser | Pre-warms the function and DB connection when a donor shows interest. Touches no payment data. |
+| `POST /api/verify-payment` | Browser | Checks the HMAC signature, matches the payment's amount, currency and status with Razorpay, then marks it `paid`. Safe to call twice. |
+| `POST /api/razorpay-webhook` | Razorpay | Verified against the **raw** body. Settles donors who paid but closed the tab. Handles `payment.captured`, `order.paid`, `payment.failed`. |
 
-| Route                        | Called by | What it does                                                                                                                                                                            |
-| ---------------------------- | --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `POST /api/create-order`     | Browser   | Validates the amount (whole ₹, within limits), converts to paise **on the server**, creates the Razorpay order, stores it as `created`, returns `{ orderId, amount, currency, keyId }`. |
-| `POST /api/verify-payment`   | Browser   | Checks the HMAC signature, confirms the order is ours, fetches the payment from Razorpay and matches amount / currency / status, then marks the donation `paid`. Safe to call twice.    |
-| `POST /api/razorpay-webhook` | Razorpay  | Signed with the webhook secret and verified against the **raw** body. Settles donors who paid but closed the tab. Handles `payment.captured`, `order.paid`, `payment.failed`.           |
+The API talks to Razorpay through a tiny built-in client ([`razorpay-lite.js`](./server/src/razorpay-lite.js)) using Node's `fetch`. The official `razorpay` package is **not** a dependency, which keeps serverless cold starts short.
 
-### Setup
+<details>
+<summary><b>Setup checklist</b></summary>
 
-1. **Install (backend only):** `cd server && npm install razorpay --ignore-scripts`, then commit `package-lock.json`. Run `npm audit --omit=dev`.
-2. **Environment variables** (Vercel → Settings → Environment Variables, or `server/.env` locally):
+1. Set `RAZORPAY_KEY_ID` (`rzp_test_...` first), `RAZORPAY_KEY_SECRET` and `RAZORPAY_WEBHOOK_SECRET` (`openssl rand -hex 32`) in Vercel or `server/.env`.
+2. Razorpay Dashboard → *Settings → Webhooks*: URL `https://YOUR-API/api/razorpay-webhook`, the same secret, events `payment.captured`, `order.paid`, `payment.failed` (optionally `payment.authorized`).
+3. Test with test keys and confirm the `donations` document becomes `paid`. Watch the browser console for CSP messages on the first payment.
+4. To go live: complete Razorpay activation, switch to `rzp_live_` keys, redeploy, make one small real payment.
 
-   | Variable                                | Value                                                  |
-   | --------------------------------------- | ------------------------------------------------------ |
-   | `RAZORPAY_KEY_ID`                       | `rzp_test_...` first, `rzp_live_...` later             |
-   | `RAZORPAY_KEY_SECRET`                   | From Razorpay Dashboard → API Keys (shown once)        |
-   | `RAZORPAY_WEBHOOK_SECRET`               | Long random string you choose (`openssl rand -hex 32`) |
-   | `DONATION_MIN_INR` / `DONATION_MAX_INR` | Optional limits, default ₹1 / ₹50,000                  |
-   | `DONATION_RATE_LIMIT_PER_MIN`           | Optional per-IP limit, default 20                      |
+</details>
 
-3. **Webhook:** Razorpay Dashboard → Settings → Webhooks → URL `https://YOUR-API/api/razorpay-webhook`, same secret as above, events `payment.captured`, `order.paid`, `payment.failed` (optionally `payment.authorized`).
-4. **Test with test keys** and check that the `donations` document becomes `paid`. Keep your browser console open for any CSP message on the first payment.
-5. **Go live:** complete Razorpay activation, switch to `rzp_live_` keys, redeploy, make one small real payment.
+<details>
+<summary><b><code>donations</code> document fields</b></summary>
 
-### `donations` collection
+| Field | Meaning |
+| --- | --- |
+| `_id` | Razorpay order id |
+| `status` | `created` → `authorized` or `paid` |
+| `amount`, `currency` | In paise, and `INR` |
+| `paymentId`, `method` | Set once verified (`paymentId` is unique) |
+| `donorName` | Optional, sanitized |
+| `createdAt`, `verifiedAt` | Timestamps |
 
-| Field                     | Meaning                                                  |
-| ------------------------- | -------------------------------------------------------- |
-| `_id`                     | Razorpay order id                                        |
-| `status`                  | `created` → `authorized` or `paid`                       |
-| `amount`, `currency`      | In paise and `INR`                                       |
-| `paymentId`, `method`     | Set once the payment is verified (`paymentId` is unique) |
-| `donorName`               | Optional, sanitized                                      |
-| `createdAt`, `verifiedAt` | Timestamps                                               |
+</details>
 
-### Security rules
+### 🔐 Security rules
 
-- 🔐 The **key secret and webhook secret live only in server environment variables.** Never put them in `js/`, `index.html`, this README or git. Rotate the secret immediately if it leaks.
+- The **key secret and webhook secret live only in server environment variables.** Never put them in `js/`, `index.html`, this README or git. Rotate immediately if leaked.
 - The browser is never trusted for the amount or for "payment success". Only the server's signature check plus a Razorpay payment lookup marks a donation paid.
 - Signatures are compared in constant time, routes are rate limited, CORS is limited to `ALLOWED_ORIGINS`, and responses are `Cache-Control: no-store`.
 
 ---
 
-## 🗄 Archive Folder
+## 🗄 Versions & Archive
 
-The [`archive/`](./archive) folder is a **store folder** for old versions of the app. It is kept for reference and is not part of the active app.
+| Version | Type | Location | Notes |
+| --- | --- | --- | --- |
+| **Current** | Static frontend + analytics & payments API | [`/`](./) and [`/server`](./server) | Stats bar, tracking, donations, MongoDB Atlas |
+| **v1.0 (archive)** | ⚡ Serverless, frontend only | [`/archive/v1.0`](./archive/v1.0) | No backend, no database, no stats bar. Needs only GitHub Pages. |
 
-| Item                                       | Purpose                                                                                                                                                                                                                                              |
-| ------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [`archive/v1.0`](./archive/v1.0)           | ⚡ **Serverless BEU Syllabus App.** Frontend only: no `server/`, no MongoDB, no stats bar. Works with just GitHub Pages.                                                                                                                             |
-| [`archive/.nojekyll`](./archive/.nojekyll) | Empty marker file. It tells GitHub Pages **not to run Jekyll** on this folder, so the archived files (including folders such as `.github` and underscore-named paths) are not processed or broken and cannot cause a Pages build / deployment error. |
+The [`archive/`](./archive) folder stores old versions for reference. It is not part of the active app.
 
-### Rules for the archive
-
-- Do not edit files inside `archive/` unless you are fixing a bug in that old version.
-- Keep `.nojekyll` in place. Deleting it can bring back Jekyll processing errors.
-- New old versions go in their own folder, for example `archive/v1.1`, `archive/v2.0`.
+- Do not edit `archive/` unless you are fixing a bug in that old version.
+- Keep [`archive/.nojekyll`](./archive/.nojekyll). It stops GitHub Pages from running Jekyll on the folder, which prevents build errors from paths like `.github`.
+- Add new old versions in their own folder, for example `archive/v1.1`.
 
 ---
 
@@ -425,29 +431,32 @@ The [`archive/`](./archive) folder is a **store folder** for old versions of the
 
 ## 🤝 Contributing
 
-Contributions are welcome!
+Contributions are welcome.
 
 1. Fork the repository
-2. Create a branch: `git checkout -b feature-name`
-3. Commit: `git commit -m "Add new feature"`
-4. Push: `git push origin feature-name`
+2. Create a branch: `git checkout -b feature/short-name`
+3. Commit your changes: `git commit -m "Add short description"`
+4. Push: `git push origin feature/short-name`
 5. Open a Pull Request
+
+To add or fix a syllabus link, edit `js/data.js` and keep the `syllabus[semester][session][branch]` structure.
 
 ---
 
 ## 👨‍💻 Developer
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mdzafar864/BEU-Syllabus-App/main/assets/Developer.png" alt="Md Zafar" width="150">
-</p>
+<div align="center">
 
-<p align="center">
-  <b>Md Zafar</b><br>
-  💻 Full Stack Developer • 🎓 B.Tech Student • 🏫 Bihar Engineering University<br><br>
-  <a href="https://mdzafar864.github.io/Portfolio/">🌐 Portfolio</a> •
-  <a href="https://github.com/mdzafar864">🐙 GitHub</a> •
-  <a href="https://mdzafar864.github.io/BEU-Syllabus-App/">🚀 Live App</a>
-</p>
+<img src="./assets/Developer.png" alt="Md Zafar" width="130">
+
+**Md Zafar**
+Full Stack Developer · B.Tech Student · Bihar Engineering University
+
+[🌐 Portfolio](https://mdzafar864.github.io/Portfolio/) ·
+[🐙 GitHub](https://github.com/mdzafar864) ·
+[🚀 Live App](https://mdzafar864.github.io/BEU-Syllabus-App/)
+
+</div>
 
 ---
 
@@ -455,17 +464,17 @@ Contributions are welcome!
 
 Licensed under the **MIT License**.
 
-## 🙏 Acknowledgements
-
-Bihar Engineering University • GitHub • Open Source Community • All Contributors • Every BEU Student
+**Acknowledgements:** Bihar Engineering University · GitHub · the open-source community · every BEU student.
 
 ---
 
-<p align="center">
-  ⭐ If this project helps you, please star the repo and share it with friends!<br><br>
-  <a href="https://github.com/mdzafar864/BEU-Syllabus-App">⭐ Star Repository</a> •
-  <a href="https://mdzafar864.github.io/BEU-Syllabus-App/">🌐 Live Demo</a> •
-  <a href="https://github.com/mdzafar864">🐙 GitHub</a>
-</p>
+<div align="center">
 
-<p align="center">© 2026 MZ Tech Solutions. <b>All Rights Reserved.</b></p>
+⭐ If this project helps you, please star the repo and share it with friends.
+
+[Star Repository](https://github.com/mdzafar864/BEU-Syllabus-App) ·
+[Live Demo](https://mdzafar864.github.io/BEU-Syllabus-App/)
+
+© 2026 MZ Tech Solutions. All Rights Reserved.
+
+</div>
