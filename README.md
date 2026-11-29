@@ -54,7 +54,7 @@ Branch-wise · Semester-wise · Session-wise · Installable PWA
 
 ## 📖 About
 
-**BEU Syllabus App** is a Progressive Web App for students of **Bihar Engineering University (BEU)**. Pick a semester, a session and a branch, then preview or download the official syllabus PDF. No login, no sign-up, and it works on any device.
+**BEU Syllabus App** is a Progressive Web App for students of **Bihar Engineering University (BEU)**. Pick a branch, a semester and a session, then preview or download the official syllabus PDF. No login, no sign-up, and it works on any device.
 
 The frontend is a **static site on GitHub Pages**. A small **Node.js API on Vercel** handles anonymous usage stats and optional donations, with **MongoDB Atlas** as the database.
 
