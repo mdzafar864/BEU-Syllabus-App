@@ -20,6 +20,7 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -34,6 +35,8 @@ jobs:
       # (deployed copy only). Needs the MONGODB_URI repository secret; without
       # it, or if the database is down, the committed file is deployed as is.
       - name: Update user stats JSON
+        # A failed npm install must not block the site deploy either.
+        continue-on-error: true
         env:
           MONGODB_URI: ${{ secrets.MONGODB_URI }}
           MONGODB_DB: ${{ vars.MONGODB_DB }}
@@ -47,7 +50,7 @@ jobs:
         run: node scripts/build-sw.js
 
       - name: Remove files that should not be published
-        run: rm -rf scripts .github .git server/node_modules
+        run: rm -rf scripts .github .git server
 
       - uses: actions/configure-pages@v5
 
