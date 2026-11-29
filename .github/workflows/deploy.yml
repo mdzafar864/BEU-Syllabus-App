@@ -1,0 +1,59 @@
+name: Build and deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  # Re-deploys hourly so user-stats.json stays fresh (change as you like).
+  schedule:
+    - cron: "17 * * * *"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # Reads the total user count from MongoDB and writes user-stats.json
+      # (deployed copy only). Needs the MONGODB_URI repository secret; without
+      # it, or if the database is down, the committed file is deployed as is.
+      - name: Update user stats JSON
+        env:
+          MONGODB_URI: ${{ secrets.MONGODB_URI }}
+          MONGODB_DB: ${{ vars.MONGODB_DB }}
+        run: |
+          npm install --prefix server --omit=dev --no-audit --no-fund
+          node scripts/update-user-stats.js
+
+      # Stamps a fresh BUILD_ID into service-worker.js and version.json
+      # (only in the deployed copy; nothing is committed back to the repo).
+      - name: Stamp build id
+        run: node scripts/build-sw.js
+
+      - name: Remove files that should not be published
+        run: rm -rf scripts .github .git server/node_modules
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
